@@ -10,33 +10,24 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Ana Clara & Felipe — Convite de casamento">
 <meta property="og:description" content="Com a bênção de Deus, convidamos você para celebrar o nosso casamento. 30 de janeiro de 2027, às 19h30, em Brasília.">
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#e9e2d5;--paper:#f6f2e8;--ink:#765b3b;--muted:#766951;--accent:#a78350;--line:#d8cab4;--button:#765b3b;--button-text:#fff;--sans:"DM Sans",system-ui,sans-serif}
 *{box-sizing:border-box}
-body{min-height:100vh;margin:0;padding:16px;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+body{min-height:100vh;margin:0;padding:12px;display:grid;place-items:safe center;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-.invitation{width:min(100%,520px);padding:14px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 40px #533b2918}
-.poster{display:block;width:100%;height:auto;border-radius:16px}
-.date-time{margin:12px 0 0;color:var(--muted);font-size:15px;letter-spacing:.08em}
-.enter{display:inline-block;margin-top:14px;padding:12px 26px;background:var(--button);color:var(--button-text);font-size:14px;text-decoration:none;border-radius:999px;transition:transform .2s ease,background .2s ease}
+.invitation{width:min(100%,520px);padding:10px;text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 40px #533b2918}
+.poster{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100vh - 160px);max-height:calc(100svh - 160px);margin:0 auto;border-radius:12px}
+.date-time{margin:8px 0 0;color:var(--muted);font-size:14px;letter-spacing:.04em}
+.enter{display:inline-block;margin-top:10px;padding:11px 24px;background:var(--button);color:var(--button-text);font-size:14px;text-decoration:none;border-radius:999px;transition:transform .2s ease,background .2s ease}
 .enter:hover{transform:translateY(-2px);background:#3e2a1e}
-@media(max-width:480px){body{padding:10px}.invitation{padding:10px}}
 @media(prefers-reduced-motion:reduce){.enter{transition:none}}
 </style>
 </head>
 <body>
-<main class="invitation">
-  <img class="monogram" src="assets/monograma.jpeg" alt="Monograma Ana Clara e Felipe">
-  <h1><span>Ana Clara</span><span class="join">e</span><span>Felipe</span></h1>
-  <p class="eyebrow">Convite de casamento</p>
-  <p class="date"><time datetime="2027-01-30T19:30:00-03:00">30.01.2027</time></p>
-  <p class="date-time">às 19h30 · Brasília, DF</p>
-  <div class="artwork">
-    <img class="church" src="assets/igreja-aquarela.png" alt="Ilustração aquarelada da igreja onde será celebrada a cerimônia">
-    <img class="floral floral-left" src="assets/ramo-floral.svg" alt="" aria-hidden="true">
-    <img class="floral floral-right" src="assets/ramo-floral.svg" alt="" aria-hidden="true">
-  </div>
+<main class="invitation" id="convite">
+  <img class="poster" src="assets/convite-save-the-date.jpeg" alt="Save the date: Ana e Felipe vão se casar em 30 de janeiro de 2027.">
+  <p class="date-time"><time datetime="2027-01-30T19:30:00-03:00">30 de janeiro de 2027 · 19h30</time></p>
   <a class="enter" href="site.html">Ver convite completo</a>
 </main>
 </body>
