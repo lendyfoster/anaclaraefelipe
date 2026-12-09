@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="400" viewBox="0 0 200 400">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0C15-24 41-28 58-12 48 10 21 17 0 0Z" fill="#7e8a70" fill-opacity=".72"/>
+      <path d="M3 0Q29-5 54-12" fill="none" stroke="#68745e" stroke-opacity=".62" stroke-width="1.5"/>
+    </g>
+    <g id="blossom" fill="#f3eadb" fill-opacity=".9" stroke="#bca27b" stroke-opacity=".8" stroke-width="1.5">
+      <ellipse cy="-13" ry="10" rx="6"/>
+      <ellipse cy="-13" ry="10" rx="6" transform="rotate(72)"/>
+      <ellipse cy="-13" ry="10" rx="6" transform="rotate(144)"/>
+      <ellipse cy="-13" ry="10" rx="6" transform="rotate(216)"/>
+      <ellipse cy="-13" ry="10" rx="6" transform="rotate(288)"/>
+      <circle r="4" fill="#c59f66" stroke="none"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#788367" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M8 398C24 352 49 316 73 277s43-71 53-113 30-88 42-143"/>
+    <path d="M42 335c-10-28-25-48-39-65m70 8c-5-31-3-54 8-77m45-37c-2-29 5-49 20-67"/>
+    <path d="M20 369c24-14 40-31 50-54m63-151c-18-19-27-39-27-61"/>
+  </g>
+  <g>
+    <use href="#leaf" transform="translate(14 367) rotate(188) scale(.8)"/>
+    <use href="#leaf" transform="translate(27 340) rotate(-35) scale(.68)"/>
+    <use href="#leaf" transform="translate(43 309) rotate(198) scale(.78)"/>
+    <use href="#leaf" transform="translate(57 282) rotate(-28) scale(.72)"/>
+    <use href="#leaf" transform="translate(75 247) rotate(196) scale(.72)"/>
+    <use href="#leaf" transform="translate(88 215) rotate(-26) scale(.68)"/>
+    <use href="#leaf" transform="translate(108 179) rotate(200) scale(.72)"/>
+    <use href="#leaf" transform="translate(117 145) rotate(-24) scale(.66)"/>
+    <use href="#leaf" transform="translate(137 111) rotate(202) scale(.68)"/>
+    <use href="#leaf" transform="translate(147 78) rotate(-18) scale(.62)"/>
+    <use href="#leaf" transform="translate(38 331) rotate(-28) scale(.6)"/>
+    <use href="#leaf" transform="translate(77 260) rotate(205) scale(.62)"/>
+    <use href="#leaf" transform="translate(133 157) rotate(-25) scale(.6)"/>
+  </g>
+  <g opacity=".82">
+    <use href="#blossom" transform="translate(18 312) scale(.84)"/>
+    <use href="#blossom" transform="translate(83 235) scale(.68)"/>
+    <use href="#blossom" transform="translate(158 99) scale(.76)"/>
+    <use href="#blossom" transform="translate(53 377) scale(.58)"/>
+  </g>
+</svg>
