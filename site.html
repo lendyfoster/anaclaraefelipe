@@ -954,19 +954,24 @@ $("enviar").onclick=async()=>{
     return;
   }
   button.disabled=true;button.textContent="Enviando…";status.textContent="";
+  let encaminhada=false;
   try{
-    const request=fetch(C.googleSheetsWebAppUrl,{method:"POST",mode:"no-cors",
-      headers:{"Content-Type":"text/plain;charset=UTF-8"},
-      body:JSON.stringify({name:n,attendance:vai,people:qtd,guests:acompanhantes})});
+    const payload=JSON.stringify({name:n,attendance:vai,people:qtd,guests:acompanhantes});
+    if(typeof navigator.sendBeacon!=="function"){
+      throw new Error("Seu navegador não permite enviar a confirmação em segundo plano. Tente outro navegador.");
+    }
+    if(!navigator.sendBeacon(C.googleSheetsWebAppUrl,payload)){
+      throw new Error("O navegador não conseguiu iniciar o envio. Verifique sua conexão e tente novamente.");
+    }
+    encaminhada=true;
     const mensagem=`Olá! Aqui é ${n}. ${vai}. Pessoas: ${qtd}.${acompanhantes.length?` Acompanhantes: ${acompanhantes.join(", ")}.`:""}`;
     window.open(`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(mensagem)}`,"_blank","noopener");
-    await request;
-    status.textContent="Solicitação enviada. Confira se a resposta apareceu na planilha; o WhatsApp também foi aberto.";
+    status.textContent="Confirmação encaminhada. Confira se ela apareceu na planilha; o WhatsApp também foi aberto.";
     if(vai==="Sim, estarei lá")refreshOverallChallengeProgress();
   }catch(error){
     status.textContent=`Não foi possível enviar à planilha. ${error instanceof Error?error.message:"Verifique sua conexão e tente novamente."}`;
   }finally{
-    button.disabled=false;button.textContent="Enviar confirmação";
+    button.disabled=encaminhada;button.textContent=encaminhada?"Confirmação encaminhada":"Enviar confirmação";
   }
 };
 </script>
